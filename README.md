@@ -1,6 +1,6 @@
 # makships
 
-I build small AI tools that save me time, then ship them in the open.
+I'm passionate about learning, exploring and building with AI. Most of what I learn turns into a small tool that saves me time, which I then ship in the open.
 
 Write-ups of each build, with what it does and what it cost: **[portfolio](https://www.mohammed-ahmed.workers.dev)**
 
