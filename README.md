@@ -1,6 +1,6 @@
 # makships
 
-I'm passionate about learning, exploring and building with AI. Most of what I learn turns into a small tool that saves me time, which I then ship in the open.
+I learn AI by building with it. Every experiment that proves useful becomes a small, practical tool, shipped in the open.
 
 Write-ups of each build, with what it does and what it cost: **[portfolio](https://www.mohammed-ahmed.workers.dev)**
 
