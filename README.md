@@ -11,4 +11,10 @@ Write-ups of each build, with what it does and what it cost: **[portfolio](https
 | [Region_Hopper](https://github.com/makships/Region_Hopper) | Compares a tour's or cruise's price across the operator's regional websites and converts it to USD |
 | [screen-scribe](https://github.com/makships/screen-scribe) | Records a screen through OBS, snaps timestamped slide screenshots and transcribes locally; nothing is uploaded |
 
+**Private build.** The code stays private, and the write-up covers how it works:
+
+| Project | What it does |
+|---|---|
+| [Halcyon wealth dashboard](https://www.mohammed-ahmed.workers.dev/builds/personal-finance-app/) | Brings accounts from several banks and brokerages into one private view of net worth, transactions, holdings and realised gains, on Cloudflare Workers and D1 |
+
 Python · LLM pipelines · Cloudflare Workers
